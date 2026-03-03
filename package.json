@@ -1,0 +1,56 @@
+{
+  "name": "@monasweata99/perf-hud",
+  "version": "1.0.0",
+  "description": "A lightweight real-time browser performance monitoring HUD with React integration",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "performance",
+    "web-vitals",
+    "fps",
+    "cls",
+    "inp",
+    "react",
+    "monitoring",
+    "hud",
+    "devtools"
+  ],
+  "author": "eramalingam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monasweata99/perf-hud"
+  },
+  "peerDependencies": {
+    "react": ">=17.0.0",
+    "react-dom": ">=17.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}
